@@ -1,0 +1,92 @@
+[
+  {
+    "scene": 1,
+    "start": 0.0,
+    "end": 5.0,
+    "text": "Meet Leo. He thinks he's bombing this job interview... yet psychology says he's winning.",
+    "spoken_dur": 4.921,
+    "spoken_end": 4.921,
+    "wav": "line00_fit.wav"
+  },
+  {
+    "scene": 2,
+    "start": 5.0,
+    "end": 12.5,
+    "text": "First, the illusion of transparency. Leo's heart is racing, so he assumes the hiring manager sees his panic.",
+    "spoken_dur": 6.971,
+    "spoken_end": 11.971,
+    "wav": "line01.wav"
+  },
+  {
+    "scene": 3,
+    "start": 12.5,
+    "end": 20.5,
+    "text": "In reality, studies show strangers spot far less of our inner nerves than we think. Outside, Leo looks calm.",
+    "spoken_dur": 7.298,
+    "spoken_end": 19.798,
+    "wav": "line02.wav"
+  },
+  {
+    "scene": 4,
+    "start": 20.5,
+    "end": 28.5,
+    "text": "Second, the two-second pause. Tough question\u2014Leo blanks for two full seconds before speaking, fearing an awkward silence.",
+    "spoken_dur": 7.71,
+    "spoken_end": 28.21,
+    "wav": "line03.wav"
+  },
+  {
+    "scene": 5,
+    "start": 28.5,
+    "end": 37.0,
+    "text": "Research finds a brief one-to-two-second pause actually signals active listening, making your answer sound calmer and more thoughtful.",
+    "spoken_dur": 8.41,
+    "spoken_end": 36.91,
+    "wav": "line04_fit.wav"
+  },
+  {
+    "scene": 6,
+    "start": 37.0,
+    "end": 45.0,
+    "text": "Third, the cocktail party effect. Halfway through, the tired recruiter drifts onto autopilot after hearing ten candidates.",
+    "spoken_dur": 7.741,
+    "spoken_end": 44.741,
+    "wav": "line05.wav"
+  },
+  {
+    "scene": 7,
+    "start": 45.0,
+    "end": 53.0,
+    "text": "Leo naturally says her name once. Hearing our own name lights up attention networks, snapping her focus right back.",
+    "spoken_dur": 7.812,
+    "spoken_end": 52.812,
+    "wav": "line06.wav"
+  },
+  {
+    "scene": 8,
+    "start": 53.0,
+    "end": 60.5,
+    "text": "Finally, the advice-seeking effect. Asked if he has questions, Leo asks, what advice would you give someone starting here?",
+    "spoken_dur": 6.769,
+    "spoken_end": 59.769,
+    "wav": "line07.wav"
+  },
+  {
+    "scene": 9,
+    "start": 60.5,
+    "end": 68.0,
+    "text": "Experiments show asking for genuine advice doesn't make you look unsure\u2014people actually rate you as more competent.",
+    "spoken_dur": 6.13,
+    "spoken_end": 66.63,
+    "wav": "line08.wav"
+  },
+  {
+    "scene": 10,
+    "start": 68.0,
+    "end": 75.0,
+    "text": "Leo gets the offer. Which moment surprised you most? Drop a comment, and follow for more psychology stories.",
+    "spoken_dur": 6.93,
+    "spoken_end": 74.93,
+    "wav": "line09_fit.wav"
+  }
+]

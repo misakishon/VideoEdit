@@ -1,0 +1,27 @@
+# Psychology Says #3 — Story Script: *"Why Leo's 'Worst' Job Interview Actually Got Him Hired"*
+
+- **Format:** `9:16` (`1080x1920`), `60fps` CFR, `75.0s` source → **`60.0s` (1 minute exact) at `1.25x`**.
+- **Voiceover:** Gemini TTS (`Charon` voice) from `narration.txt` (`176` words).
+- **Captions:** **100% verbatim spoken-word karaoke captions** at `y = 465` (`CAP_SIZE = 68`, active spoken word highlighted in scene accent pill), synced directly to RMS speech bursts in `vo\vo_75s.wav`.
+- **Palette:** Cream paper `#FBF7EE`, black ink `#141414`, Crimson `#FF4F2E` (Scenes 2–3), Gold `#FFD43B` (Scenes 4–5), Electric Blue `#3B82F6` (Scenes 6–7), Emerald `#22B357` (Scenes 8–9).
+
+## 10-Scene Story Table (Exact `1.25x`-Divisible Boundaries)
+
+| # | Source (s) | Final 1.25x (s) | Pill / Accent | Verbatim Narration | Stickman Story Staging (for Dwight) |
+|---|---|---|---|---|---|
+| 1 | `0.0–5.0` | `0.0–4.0` | `STORY FILE #03` · Ink `#141414` | Meet Leo. He thinks he's bombing this job interview... yet psychology says he's winning. | **HOOK.** Spotlight snaps onto **Leo** (nervous stickman in a tie) sitting across an interview desk from Recruiter stickman (clipboard). Red sweat drops fly off Leo while Detective stickman pops in stage-left holding a `WINNING?` stamp. |
+| 2 | `5.0–12.5` | `4.0–10.0` | `1 · TRANSPARENCY` · Crimson `#FF4F2E` | First, the illusion of transparency. Leo's heart is racing, so he assumes the hiring manager sees his panic. | Thought bubble over Leo shows a giant beating crimson heart + flashing `PANIC 100%` siren; dashed crimson arrow shoots from Leo's chest toward the Recruiter's eyes. |
+| 3 | `12.5–20.5` | `10.0–16.4` | `1 · TRANSPARENCY` · Crimson `#FF4F2E` | In reality, studies show strangers spot far less of our inner nerves than we think. Outside, Leo looks calm. | Split/reveal across the desk: Recruiter's view through glasses shows Leo sitting composed with a green `CALM ✓` tag (`INNER: 90%` vs `SEEN: ~20%` bar). Recruiter nods warmly. |
+| 4 | `20.5–28.5` | `16.4–22.8` | `2 · THE 2s PAUSE` · Gold `#FFD43B` | Second, the two-second pause. Tough question—Leo blanks for two full seconds before speaking, fearing an awkward silence. | Recruiter fires a speech bubble `"Hardest challenge?"`. A gold stopwatch (`2.0s`) ticks between them while Leo sits still, eyes wide, worried `"...uh oh"` thought bubble fading in. |
+| 5 | `28.5–37.0` | `22.8–29.6` | `2 · THE 2s PAUSE` · Gold `#FFD43B` | Research finds a brief one-to-two-second pause actually signals active listening, making your answer sound calmer and more thoughtful. | The `2.0s` stopwatch glows Gold `#FFD43B` and transforms into a lightbulb + `+THOUGHTFUL ★` badge above Leo as he gestures calmly; Recruiter writes a gold star on her clipboard. |
+| 6 | `37.0–45.0` | `29.6–36.0` | `3 · NAME RADAR` · Blue `#3B82F6` | Third, the cocktail party effect. Halfway through, the tired recruiter drifts onto autopilot after hearing ten candidates. | Recruiter slumps slightly with floating `zZz` + faded `CANDIDATE #10` stack of folders behind her; grey static waves Cloud her head (`AUTOPILOT`). |
+| 7 | `45.0–53.0` | `36.0–42.4` | `3 · NAME RADAR` · Blue `#3B82F6` | Leo naturally says her name once. Hearing our own name lights up attention networks, snapping her focus right back. | Leo leans in with an electric-blue speech bubble `"Great point, Maya—"`. Electric-blue soundwave rings (`#3B82F6`) ripple across the desk, popping the `zZz` cloud and lighting a spark over the Recruiter's head (`FOCUS ON!`). |
+| 8 | `53.0–60.5` | `42.4–48.4` | `4 · ADVICE FLIP` · Emerald `#22B357` | Finally, the advice-seeking effect. Asked if he has questions, Leo asks, what advice would you give someone starting here? | End of interview: Recruiter gestures open-handed (`"Any questions?"`). Leo leans forward with an emerald speech bubble: `"Your advice?"`. |
+| 9 | `60.5–68.0` | `48.4–54.4` | `4 · ADVICE FLIP` · Emerald `#22B357` | Experiments show asking for genuine advice doesn't make you look unsure—people actually rate you as more competent. | Crossed-out grey `UNSURE ✗` tag drops away as an emerald `+COMPETENT ▲` meter shoots up beside Leo; Recruiter grins and extends hand for a handshake across the desk. |
+| 10 | `68.0–75.0` | `54.4–60.0` | `HIRED · CASE #03` · All 4 Accents | Leo gets the offer. Which moment surprised you most? Drop a comment, and follow for more psychology stories. | Bold emerald/crimson `HIRED!` stamp slams onto the contract folder! Leo cheers while Detective stickman tips his fedora surrounded by 4 clue badges, pointing to viewer and down to comment bubble. |
+
+## Peer-Reviewed Fact-Check (Non-Clinical)
+1. **Illusion of Transparency:** Gilovich, Savitsky, & Medvec (1998), *Journal of Personality and Social Psychology*, 75(2), 332–346 — speakers systematically overestimate how visible their internal nervousness is to observers.
+2. **Brief Conversational Pause (1–2s):** Koudenburg, Postmes, & Gordijn (2011) / Curhan et al. (2021), *Journal of Applied Psychology* — brief reflective pauses (1–2s, before extended >4s awkward thresholds) signal deliberation and active listening.
+3. **Cocktail Party / Own-Name Effect:** Cherry (1953), *JASA*; Moray (1959); Carmody & Lewis (2006), *Brain Research* — hearing one's own name preferentially recruits attention networks even under cognitive load.
+4. **Advice-Seeking Effect:** Brooks, Gino, & Schweitzer (2015), *"Smart People Ask for (My) Advice: Seeking Advice Boosts Perceptions of Competence"*, *Management Science*, 61(6), 1421–1435.
