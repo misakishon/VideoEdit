@@ -186,7 +186,7 @@
   const fidget = [[0, 1]]; for (let i = 0; i < 12; i++) fidget.push([4.5 + i * 0.22, i % 2 ? 1 : -1]); fidget.push([7.2, 1]);
 
   window.VIDEO = {
-    duration: 75, capY: 450, progress: true,
+    duration: 75, capY: 465, progress: true,
     poses: {
       sit: { rt: 88, rs: 0, lt: 84, ls: -2, ru: 58, rf: 95, lu: 48, lf: 92 },
       sitChin: { lean: 12, rt: 88, rs: 0, lt: 102, ls: 38, ru: 52, rf: -162, lu: 52, lf: 96, head: 4 },
@@ -198,28 +198,51 @@
       tip: { ru: 122, rf: -166, head: -6 },
       highfive: { ru: 132, rf: 146, head: -6 }
     },
+    // Verbatim spoken-word captions synced to RMS bursts in vo/vo_75s.wav + narration.txt
     captions: [
-      { t0: 0.25, t1: 2.5, text: 'Psychology says...' },
-      { t0: 2.5, t1: 4.95, text: '4 hidden *clues*' },
-      { t0: 5.05, t1: 8.6, text: '1. Check the *feet*' },
-      { t0: 8.6, t1: 12.45, text: '*Faces* lie first' },
-      { t0: 12.55, t1: 16.3, text: 'Torso: *staying*' },
-      { t0: 16.3, t1: 20.45, text: 'Feet: *exiting*' },
-      { t0: 20.55, t1: 24.3, text: '2. Chameleon *effect*' },
-      { t0: 24.3, t1: 28.45, text: '*Unconscious* mirroring' },
-      { t0: 28.55, t1: 32.6, text: 'Subtle match = *warmer*' },
-      { t0: 32.6, t1: 36.95, text: '*Zero* awareness' },
-      { t0: 37.05, t1: 40.8, text: '3. Ben Franklin *effect*' },
-      { t0: 40.8, t1: 44.95, text: 'Tiny *10s* favor' },
-      { t0: 45.05, t1: 49.0, text: 'Brain *justifies* help' },
-      { t0: 49.0, t1: 52.95, text: '"I *like* them"' },
-      { t0: 53.05, t1: 56.8, text: '4. Peak-end *rule*' },
-      { t0: 56.8, t1: 60.45, text: 'No full *average*' },
-      { t0: 60.55, t1: 64.3, text: 'The *peak* + the *end*' },
-      { t0: 64.3, t1: 67.95, text: '*End* strong' },
-      { t0: 68.05, t1: 70.1, text: '4 clues *decoded*' },
-      { t0: 70.1, t1: 72.8, text: 'Which clue got *you*?' },
-      { t0: 72.8, t1: 74.98, text: 'Drop a *comment*!' }
+      // S1 (0.00 - 4.92)
+      { t0: 0.00, t1: 1.20, speakEnd: 1.11, text: '*Psychology* says...' },
+      { t0: 1.20, t1: 4.26, speakEnd: 4.19, text: "four tiny *clues* quietly reveal someone's *mind*." },
+      { t0: 4.26, t1: 4.98, speakEnd: 4.92, text: 'Watch *closely*.' },
+      // S2 (5.00 - 11.68)
+      { t0: 5.00, t1: 7.15, speakEnd: 7.04, text: 'Clue *one*: check the *feet*.' },
+      { t0: 7.15, t1: 9.58, speakEnd: 9.48, text: 'People manage their *facial* expressions first,' },
+      { t0: 9.58, t1: 12.20, speakEnd: 11.66, text: 'so they often forget what their *feet* do.' },
+      // S3 (12.50 - 19.41)
+      { t0: 12.50, t1: 15.76, speakEnd: 15.71, text: "Even when someone's *torso* faces you," },
+      { t0: 15.76, t1: 17.86, speakEnd: 17.81, text: '*feet* angled toward the *exit*' },
+      { t0: 17.86, t1: 20.05, speakEnd: 19.38, text: "often hint they're ready to *wrap up*." },
+      // S4 (20.50 - 28.43)
+      { t0: 20.50, t1: 22.62, speakEnd: 22.54, text: 'Clue *two*: the *chameleon* effect.' },
+      { t0: 22.62, t1: 24.60, speakEnd: 24.50, text: 'When people feel *real rapport*,' },
+      { t0: 24.60, t1: 27.16, speakEnd: 27.09, text: 'they *unconsciously* mirror your posture,' },
+      { t0: 27.16, t1: 28.48, speakEnd: 28.41, text: 'gestures, and *pace*.' },
+      // S5 (28.50 - 36.02)
+      { t0: 28.50, t1: 29.70, speakEnd: 29.61, text: 'In a classic *study*,' },
+      { t0: 29.70, t1: 32.89, speakEnd: 32.82, text: "strangers who *subtly matched* someone's body language" },
+      { t0: 32.89, t1: 34.62, speakEnd: 34.53, text: 'were rated noticeably *warmer*,' },
+      { t0: 34.62, t1: 36.55, speakEnd: 36.02, text: 'without anyone spotting *why*.' },
+      // S6 (37.00 - 43.88)
+      { t0: 37.00, t1: 39.12, speakEnd: 39.04, text: 'Clue *three*: the Ben Franklin *effect*.' },
+      { t0: 39.12, t1: 41.98, speakEnd: 41.89, text: 'Asking someone for a tiny, *ten-second* favor' },
+      { t0: 41.98, t1: 44.45, speakEnd: 43.84, text: 'can actually make them *like* you more.' },
+      // S7 (45.00 - 52.26)
+      { t0: 45.00, t1: 47.09, speakEnd: 47.01, text: 'To resolve *cognitive dissonance*,' },
+      { t0: 47.09, t1: 49.85, speakEnd: 49.78, text: 'our brain *justifies* helping someone by deciding,' },
+      { t0: 49.85, t1: 52.75, speakEnd: 52.26, text: 'hey, they must be pretty *likable* after all.' },
+      // S8 (53.00 - 59.80)
+      { t0: 53.00, t1: 55.20, speakEnd: 55.11, text: 'Clue *four*: the *peak-end* rule.' },
+      { t0: 55.20, t1: 57.00, speakEnd: 56.93, text: "Your memory doesn't *average* every minute" },
+      { t0: 57.00, t1: 60.25, speakEnd: 59.79, text: 'of an experience from *start* to *finish*.' },
+      // S9 (60.50 - 67.57)
+      { t0: 60.50, t1: 65.66, speakEnd: 65.59, text: 'Instead, studies show we judge moments mostly by their single emotional *peak*' },
+      { t0: 65.66, t1: 66.56, speakEnd: 66.48, text: 'and how they *end*.' },
+      { t0: 66.56, t1: 67.95, speakEnd: 67.53, text: '*End strong*.' },
+      // S10 (68.00 - 73.80)
+      { t0: 68.00, t1: 68.98, speakEnd: 68.89, text: 'Case *closed*.' },
+      { t0: 68.98, t1: 71.22, speakEnd: 71.14, text: 'Which clue have you spotted in *real life*?' },
+      { t0: 71.22, t1: 72.34, speakEnd: 72.28, text: 'Drop a *comment*,' },
+      { t0: 72.34, t1: 74.90, speakEnd: 73.79, text: 'and *follow* for more psychology.' }
     ],
     scenes: [
       // 1 — HOOK 0.0–5.0

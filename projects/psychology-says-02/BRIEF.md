@@ -9,7 +9,7 @@
     2. Clue #2 — Gold (`#FFD43B`)
     3. Clue #3 — Electric Blue (`#3B82F6`)
     4. Clue #4 — Emerald (`#22B357`)
-  - **Typography & Safe Zones:** Bold kinetic captions in upper third (`y ≈ 280–340` for section pills, kinetic captions clear of stickman rigs and TikTok right/bottom UI chrome).
+  - **Typography & Safe Zones:** Bold section pills in upper third (`y ≈ 280–320`), PLUS **100% verbatim spoken-word live subtitles** (`y ≈ 450–480`, `68–74px`, 3–5 words per chunk, word-by-word pop/highlight synced directly to `vo\vo_75s.wav` speech timing so every word spoken by the Gemini TTS narrator appears on screen in real time without overlapping stickmen or TikTok UI chrome).
 
 ## Mandatory Technical Specifications
 - **Aspect Ratio / Resolution:** `9:16` vertical (`1080x1920`)

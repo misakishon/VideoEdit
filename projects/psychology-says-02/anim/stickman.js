@@ -465,46 +465,76 @@
   }
 
   // ---------------------------------------------------------------- captions
-  // VIDEO.captions: [{t0, t1, text}] ; "*word*" marks highlight words. Words are spread over the window by length.
+  // VIDEO.captions: [{t0, t1, text, speakEnd?}] ; "*word*" marks emphasis. Karaoke highlights active spoken word.
+  const CAP_SIZE = 68, CAP_MAXW = 860;
   let CAPS = [];
   function prepCaptions(list) {
     const out = [];
+    ctx.save(); ctx.font = font(CAP_SIZE); ctx.letterSpacing = '1px';
+    const spW = ctx.measureText(' ').width * 1.45;
     for (const c of list || []) {
       const words = c.text.trim().split(/\s+/).map(w => { const hl = /^\*.*\*[.,!?…:;]*$/.test(w) || /^\*/.test(w) && /\*/.test(w.slice(1)); return { raw: w.replace(/\*/g, ''), hl }; });
-      // propagate multi-word highlight "*two words*"
       let open = false; c.text.trim().split(/\s+/).forEach((w, i) => { const s = w.startsWith('*'), e = /\*[.,!?…:;]*$/.test(w) && !(s && w.length === 1); if (s) open = true; if (open) words[i].hl = true; if (e) open = false; });
+      // group into chunks of 3-5 words that always fit in <= 2 lines at CAP_MAXW
       const maxW = c.chunk || 5, chunks = [];
-      for (let i = 0; i < words.length;) { let n = 0, chars = 0; while (i + n < words.length && n < maxW && chars + words[i + n].raw.length <= 30) { chars += words[i + n].raw.length + 1; n++; } if (!n) n = 1; chunks.push(words.slice(i, i + n)); i += n; }
-      const span = c.reveal != null ? c.reveal : Math.min((c.t1 - c.t0) * 0.94, words.length * 0.3), total = words.reduce((s, w) => s + w.raw.length + 2, 0);
+      for (let i = 0; i < words.length;) {
+        let n = 0, lines = 1, lineW = 0;
+        while (i + n < words.length && n < maxW) {
+          const ww = ctx.measureText(words[i + n].raw.toUpperCase()).width;
+          const nextW = lineW ? lineW + spW + ww : ww;
+          if (nextW > CAP_MAXW) {
+            if (lines >= 2) break;
+            lines = 2; lineW = ww;
+          } else {
+            lineW = nextW;
+          }
+          n++;
+        }
+        if (!n) n = 1;
+        chunks.push(words.slice(i, i + n));
+        i += n;
+      }
+      const speakEnd = c.speakEnd != null ? c.speakEnd : c.t0 + (c.t1 - c.t0) * 0.92;
+      const span = Math.max(0.05, speakEnd - c.t0), total = words.reduce((s, w) => s + w.raw.length + 2, 0);
       let tt = c.t0;
       for (const w of words) { w.t = tt; tt += span * (w.raw.length + 2) / total; }
+      for (let i = 0; i < words.length; i++) words[i].end = i + 1 < words.length ? words[i + 1].t : c.t1;
       chunks.forEach((ch, i) => out.push({ words: ch, t0: ch[0].t, t1: i + 1 < chunks.length ? chunks[i + 1][0].t : c.t1, y: c.y }));
     }
+    ctx.restore();
     return out;
   }
-  const CAP_SIZE = 88, CAP_MAXW = 860;
   function lightAccent(c) { return c === C.hi || /^#FF[D-F]/i.test(c); }
   function drawCaptions(t) {
     const ch = CAPS.find(c => t >= c.t0 && t < c.t1); if (!ch) return;
-    const CAP_Y = global.VIDEO.capY || 470, hiCol = sceneAt(t).accent || C.hi, hiTxt = lightAccent(hiCol) ? C.ink : C.white;
+    const CAP_Y = global.VIDEO.capY || 465, hiCol = sceneAt(t).accent || C.hi, hiTxt = lightAccent(hiCol) ? C.ink : C.white;
     ctx.save(); ctx.font = font(CAP_SIZE); ctx.letterSpacing = '1px';
-    const sp = ctx.measureText(' ').width, items = ch.words.map(w => ({ ...w, s: w.raw.toUpperCase(), w: ctx.measureText(w.raw.toUpperCase()).width }));
+    const sp = ctx.measureText(' ').width * 1.45, items = ch.words.map(w => ({ ...w, s: w.raw.toUpperCase(), w: ctx.measureText(w.raw.toUpperCase()).width }));
     const lines = []; let cur = [], cw = 0;
     for (const it of items) { if (cur.length && cw + sp + it.w > CAP_MAXW) { lines.push([cur, cw]); cur = []; cw = 0; } cw += (cur.length ? sp : 0) + it.w; cur.push(it); }
     if (cur.length) lines.push([cur, cw]);
     ctx.restore();
-    const LH = CAP_SIZE * 1.12, baseY = (ch.y || CAP_Y) - (lines.length - 1) * LH / 2;
+    const LH = CAP_SIZE * 1.15, baseY = (ch.y || CAP_Y) - (lines.length - 1) * LH / 2;
     lines.forEach(([ws, lw], li) => {
       let x = W / 2 - lw / 2;
       for (const it of ws) {
-        const k = t - it.t;
-        if (k >= 0) {
-          const e = E.back(clamp(k / 0.16)), cx = x + it.w / 2, cy = baseY + li * LH;
-          ctx.save(); ctx.translate(cx, cy); ctx.scale(e, e); ctx.rotate(it.hl ? -0.03 : 0);
-          if (it.hl) { ctx.save(); rrect(-it.w / 2 - 14, -CAP_SIZE * 0.52, it.w + 28, CAP_SIZE * 1.04, 16); ctx.fillStyle = hiCol; ctx.fill(); ink(6); ctx.stroke(); ctx.restore(); }
-          text(it.s, 0, 4, CAP_SIZE, it.hl ? hiTxt : C.ink, { outline: it.hl ? 0 : 20, outlineColor: C.paper, spacing: 1 });
-          ctx.restore();
+        const k = t - it.t, spoken = k >= 0, active = spoken && t < it.end;
+        const pop = spoken ? 1 + Math.sin(clamp(k / 0.14) * Math.PI) * 0.03 : 1;
+        const ce = lerp(0.86, 1, E.out(clamp((t - ch.t0) / 0.10)));
+        const cx = x + it.w / 2, cy = baseY + li * LH;
+        ctx.save(); ctx.translate(cx, cy); ctx.scale(ce * pop, ce * pop);
+        if (active) {
+          ctx.rotate(-0.02);
+          ctx.save(); rrect(-it.w / 2 - 10, -CAP_SIZE * 0.50, it.w + 20, CAP_SIZE * 1.00, 14); ctx.fillStyle = hiCol; ctx.fill(); ink(5); ctx.stroke(); ctx.restore();
+          text(it.s, 0, 3, CAP_SIZE, hiTxt, { outline: 0, spacing: 1 });
+        } else {
+          ctx.globalAlpha *= spoken ? 1 : 0.34;
+          if (spoken && it.hl) {
+            ctx.save(); rrect(-it.w / 2 - 4, CAP_SIZE * 0.44, it.w + 8, 8, 4); ctx.fillStyle = hiCol; ctx.fill(); ink(2.5); ctx.stroke(); ctx.restore();
+          }
+          text(it.s, 0, 3, CAP_SIZE, C.ink, { outline: 16, outlineColor: C.paper, spacing: 1 });
         }
+        ctx.restore();
         x += it.w + sp;
       }
     });
