@@ -1,0 +1,10 @@
+# Scratch frame dumps, QA stills, and intermediate render artifacts
+anim/stills/
+anim/frames/
+anim/_frames/
+anim/test*.mp4
+anim/stickman_75s.mp4
+vo/*.wav
+tmp/
+*.tmp
+*.log

@@ -1,0 +1,24 @@
+# Automation profiles and cache
+_edge_*
+_chrome_*
+*.log
+
+# Munder Difflin internal hive runtime & nested repo
+hive/
+roster-backups/
+
+# Dependencies & Python/Node caches
+node_modules/
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Video render scratch frames, QA stills, and intermediate raw audio
+**/stills/
+**/frames/
+**/_frames/
+**/tmp/
+**/anim/test*.mp4
+**/anim/stickman_75s.mp4
+**/vo/*.wav
+*.tmp
