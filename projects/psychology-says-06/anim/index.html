@@ -1,0 +1,43 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Psychology Says #6 — stickman animation (1080x1920, 60fps, deterministic)</title>
+<style>
+  html, body { margin: 0; background: #1b1b1b; color: #eee; font: 14px system-ui, sans-serif; }
+  body.capture { background: #FBF7EE; overflow: hidden; }
+  #wrap { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 10px; }
+  canvas { display: block; background: #FBF7EE; height: calc(100vh - 70px); aspect-ratio: 9 / 16; box-shadow: 0 8px 30px rgba(0,0,0,.5); }
+  body.capture canvas { width: 1080px; height: 1080px * 16 / 9; height: 1920px; box-shadow: none; }
+  body.capture #ui { display: none; }
+  #ui { display: flex; gap: 10px; align-items: center; width: min(900px, 95vw); }
+  #scrub { flex: 1; }
+  button { background: #333; color: #eee; border: 1px solid #555; border-radius: 6px; padding: 4px 12px; cursor: pointer; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="stage" width="1080" height="1920"></canvas>
+  <div id="ui"><button id="play">Play</button><input id="scrub" type="range" min="0" max="75" step="0.01" value="0"><span id="tc">0.00s</span></div>
+</div>
+<script src="scenes.js"></script>
+<script src="stickman.js"></script>
+<script>
+  // Preview player. Capture mode (?capture=1) hides the UI; render.cjs drives Stick.renderFrame(i).
+  const capture = new URLSearchParams(location.search).has('capture');
+  if (capture) document.body.classList.add('capture');
+  else Stick.ready.then(() => {
+    const scrub = document.getElementById('scrub'), tc = document.getElementById('tc'), btn = document.getElementById('play');
+    scrub.max = Stick.duration; let playing = false, t = 0, last = 0;
+    const show = () => { Stick.renderAt(t); scrub.value = t; tc.textContent = t.toFixed(2) + 's'; };
+    scrub.oninput = () => { t = +scrub.value; show(); };
+    btn.onclick = () => { playing = !playing; btn.textContent = playing ? 'Pause' : 'Play'; last = performance.now(); if (playing) requestAnimationFrame(loop); };
+    document.addEventListener('keydown', e => { if (e.code === 'Space') { e.preventDefault(); btn.click(); } });
+    function loop(now) { if (!playing) return; t += (now - last) / 1000; last = now; if (t >= Stick.duration) t = 0; show(); requestAnimationFrame(loop); }
+    show();
+  });
+</script>
+</body>
+</html>
+
+

@@ -1,0 +1,92 @@
+[
+  {
+    "scene": 1,
+    "start": 0.0,
+    "end": 5.0,
+    "text": "Someone leaked Marcus's secret project overnight... and he suspects his closest partner, Devon. Watch what happens.",
+    "spoken_dur": 4.919,
+    "spoken_end": 4.919,
+    "wav": "line00_fit.wav"
+  },
+  {
+    "scene": 2,
+    "start": 5.0,
+    "end": 12.5,
+    "text": "Act one: beating the bystander effect. Group messages let people hide, assuming someone else will speak up.",
+    "spoken_dur": 5.607,
+    "spoken_end": 10.607,
+    "wav": "line01.wav"
+  },
+  {
+    "scene": 3,
+    "start": 12.5,
+    "end": 20.5,
+    "text": "Classic studies show responsibility scatters in crowds, so Marcus skips the group chat and invites Devon one-on-one.",
+    "spoken_dur": 6.018,
+    "spoken_end": 18.518,
+    "wav": "line02.wav"
+  },
+  {
+    "scene": 4,
+    "start": 20.5,
+    "end": 28.5,
+    "text": "Act two: cognitive load. Calmly, Marcus asks Devon to walk through yesterday's timeline backward from evening to morning.",
+    "spoken_dur": 7.746,
+    "spoken_end": 28.246,
+    "wav": "line03.wav"
+  },
+  {
+    "scene": 5,
+    "start": 28.5,
+    "end": 37.0,
+    "text": "Research shows rehearsed stories run forward\u2014reversing the order overloads working memory, and Devon suddenly stumbles on basic details.",
+    "spoken_dur": 7.418,
+    "spoken_end": 35.918,
+    "wav": "line04.wav"
+  },
+  {
+    "scene": 6,
+    "start": 37.0,
+    "end": 45.0,
+    "text": "Act three: the false consensus effect. Defensive, Devon blurts out, hey, everyone shares early drafts with outsiders!",
+    "spoken_dur": 6.949,
+    "spoken_end": 43.949,
+    "wav": "line05.wav"
+  },
+  {
+    "scene": 7,
+    "start": 45.0,
+    "end": 53.0,
+    "text": "Studies find when people cross a line, they overestimate how many others do it too, exposing their own rationalization.",
+    "spoken_dur": 6.934,
+    "spoken_end": 51.934,
+    "wav": "line06.wav"
+  },
+  {
+    "scene": 8,
+    "start": 53.0,
+    "end": 60.5,
+    "text": "Final act: strategic silence. Instead of arguing back, Marcus sets down his mug and says nothing at all.",
+    "spoken_dur": 7.083,
+    "spoken_end": 60.083,
+    "wav": "line07.wav"
+  },
+  {
+    "scene": 9,
+    "start": 60.5,
+    "end": 68.0,
+    "text": "Conversation psychology shows people rush to fill uncomfortable silence\u2014within four seconds, Devon cracks and admits the leak.",
+    "spoken_dur": 6.989,
+    "spoken_end": 67.489,
+    "wav": "line08.wav"
+  },
+  {
+    "scene": 10,
+    "start": 68.0,
+    "end": 75.0,
+    "text": "Zero shouting, pure psychology. Would you have stayed silent? Drop a comment, and follow for more stories.",
+    "spoken_dur": 5.906,
+    "spoken_end": 73.906,
+    "wav": "line09.wav"
+  }
+]

@@ -4,6 +4,13 @@ Studio production repository for original short-form vertical (`9:16`, `1080x192
 
 ## Releases
 
+### [`projects/psychology-says-06`](projects/psychology-says-06/) — *Psychology Says #6: Psychological Drama — How Marcus Caught the Leak Without One Accusation*
+- **Genre:** Character-Driven Comic-Noir Psychological Drama Thriller (*Marcus vs. Devon — The Secret Project Leak*)
+- **Final Deliverable:** [`projects/psychology-says-06/final/psychology_says_06.mp4`](projects/psychology-says-06/final/psychology_says_06.mp4) (`1080x1920`, `60/1` CFR, `65.217s` at `1.15x`, H.264 + AAC `-14 LUFS`, `+faststart`, 100% verbatim word-by-word karaoke captions)
+- **Included Source & Docs:**
+  - [`BRIEF.md`](projects/psychology-says-06/BRIEF.md), [`script.md`](projects/psychology-says-06/script.md), [`narration.txt`](projects/psychology-says-06/narration.txt), [`tiktok_post.md`](projects/psychology-says-06/tiktok_post.md)
+  - [`anim/`](projects/psychology-says-06/anim/) (`index.html`, `scenes.js`, `stickman.js`, `render.cjs`) & [`vo/segments.json`](projects/psychology-says-06/vo/segments.json)
+
 ### [`projects/psychology-says-05`](projects/psychology-says-05/) — *Psychology Says #5: Why Ethan & Chloe's Chaotic First Date Sparked Real Chemistry*
 - **Genre:** Character-Driven Comic-Noir Romance-Decoder Story (*Ethan & Chloe's Chaotic First Date*)
 - **Final Deliverable:** [`projects/psychology-says-05/final/psychology_says_05.mp4`](projects/psychology-says-05/final/psychology_says_05.mp4) (`1080x1920`, `60/1` CFR, `60.000s`, H.264 + AAC `-14 LUFS`, `+faststart`, 100% verbatim word-by-word karaoke captions)
