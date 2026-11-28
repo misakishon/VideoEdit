@@ -4,6 +4,13 @@ Studio production repository for original short-form vertical (`9:16`, `1080x192
 
 ## Releases
 
+### [`projects/psychology-says-05`](projects/psychology-says-05/) — *Psychology Says #5: Why Ethan & Chloe's Chaotic First Date Sparked Real Chemistry*
+- **Genre:** Character-Driven Comic-Noir Romance-Decoder Story (*Ethan & Chloe's Chaotic First Date*)
+- **Final Deliverable:** [`projects/psychology-says-05/final/psychology_says_05.mp4`](projects/psychology-says-05/final/psychology_says_05.mp4) (`1080x1920`, `60/1` CFR, `60.000s`, H.264 + AAC `-14 LUFS`, `+faststart`, 100% verbatim word-by-word karaoke captions)
+- **Included Source & Docs:**
+  - [`BRIEF.md`](projects/psychology-says-05/BRIEF.md), [`script.md`](projects/psychology-says-05/script.md), [`narration.txt`](projects/psychology-says-05/narration.txt), [`tiktok_post.md`](projects/psychology-says-05/tiktok_post.md)
+  - [`anim/`](projects/psychology-says-05/anim/) (`index.html`, `scenes.js`, `stickman.js`, `render.cjs`) & [`vo/segments.json`](projects/psychology-says-05/vo/segments.json)
+
 ### [`projects/psychology-says-04`](projects/psychology-says-04/) — *Psychology Says #4: 4 Mind Traps Sara Fell For in One Saturday Afternoon*
 - **Genre:** Character-Driven Comic-Noir Stickman Story (*Sara's Saturday Afternoon*)
 - **Final Deliverable:** [`projects/psychology-says-04/final/psychology_says_04.mp4`](projects/psychology-says-04/final/psychology_says_04.mp4) (`1080x1920`, `60/1` CFR, `60.000s`, H.264 + AAC `-14 LUFS`, `+faststart`, 100% verbatim word-by-word karaoke captions)
