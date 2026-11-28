@@ -1,0 +1,92 @@
+[
+  {
+    "scene": 1,
+    "start": 0.0,
+    "end": 5.0,
+    "text": "Meet Sara. She thinks every choice today is logical... until four mind traps hit.",
+    "spoken_dur": 4.927,
+    "spoken_end": 4.927,
+    "wav": "line00_fit.wav"
+  },
+  {
+    "scene": 2,
+    "start": 5.0,
+    "end": 12.5,
+    "text": "Morning: the doorway effect. Sara walks into her bedroom for sunglasses, stops cold, and forgets why she came.",
+    "spoken_dur": 6.831,
+    "spoken_end": 11.831,
+    "wav": "line01.wav"
+  },
+  {
+    "scene": 3,
+    "start": 12.5,
+    "end": 20.5,
+    "text": "Studies show doorways act as mental event boundaries, filing away the old room's plan to load the new room.",
+    "spoken_dur": 7.68,
+    "spoken_end": 20.18,
+    "wav": "line02.wav"
+  },
+  {
+    "scene": 4,
+    "start": 20.5,
+    "end": 28.5,
+    "text": "Noon at the movies: the decoy effect. Small popcorn is four dollars, medium is six-fifty, large is seven.",
+    "spoken_dur": 6.106,
+    "spoken_end": 26.606,
+    "wav": "line03.wav"
+  },
+  {
+    "scene": 5,
+    "start": 28.5,
+    "end": 37.0,
+    "text": "Nobody wants the awkward six-fifty decoy\u2014it's planted there to make the seven-dollar bucket feel like a clever steal.",
+    "spoken_dur": 7.174,
+    "spoken_end": 35.674,
+    "wav": "line04.wav"
+  },
+  {
+    "scene": 6,
+    "start": 37.0,
+    "end": 45.0,
+    "text": "Afternoon: the IKEA effect. Sara spends an hour bolting together a slightly crooked little bookshelf at home.",
+    "spoken_dur": 6.399,
+    "spoken_end": 43.399,
+    "wav": "line05.wav"
+  },
+  {
+    "scene": 7,
+    "start": 45.0,
+    "end": 53.0,
+    "text": "Experiments show when we build something ourselves, our brain values it noticeably higher than an identical store-bought one.",
+    "spoken_dur": 7.062,
+    "spoken_end": 52.062,
+    "wav": "line06.wav"
+  },
+  {
+    "scene": 8,
+    "start": 53.0,
+    "end": 60.5,
+    "text": "Evening coffee: spontaneous trait transference. Chatting with a new friend, Sara praises an absent coworker as generous and sharp.",
+    "spoken_dur": 7.424,
+    "spoken_end": 60.424,
+    "wav": "line07_fit.wav"
+  },
+  {
+    "scene": 9,
+    "start": 60.5,
+    "end": 68.0,
+    "text": "Research shows whatever traits you use to describe absent people, listeners unconsciously attach those exact traits to you.",
+    "spoken_dur": 7.392,
+    "spoken_end": 67.892,
+    "wav": "line08.wav"
+  },
+  {
+    "scene": 10,
+    "start": 68.0,
+    "end": 75.0,
+    "text": "Four everyday traps in one day. Which one gets you most? Comment below, and follow for more psychology.",
+    "spoken_dur": 5.827,
+    "spoken_end": 73.827,
+    "wav": "line09.wav"
+  }
+]
